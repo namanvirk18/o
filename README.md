@@ -1,10 +1,10 @@
 <a name="readme-top"></a>
 
-<h2 align="center">
+<p align="center">
     <a href="https://www.onyx.app/?utm_source=onyx_repo&utm_medium=github&utm_campaign=readme"> <img width="50%" src="https://github.com/onyx-dot-app/onyx/blob/logo/OnyxLogoCropped.jpg?raw=true" /></a>
-</h2>
+</p>
 
-<h1 align="center" style="border: none;">Onyx - The context layer powered by all your apps</h1>
+<h3 align="center">The context layer for your team and AI agents</h3>
 
 <p align="center">
     <a href="https://discord.gg/TDJ59cGV2X" target="_blank">
