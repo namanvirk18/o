@@ -25,7 +25,7 @@
   </a>
 </p>
 
-# Onyx - The context layer powered by all your apps
+<h1 align="center" style="border: none;">Onyx - The context layer powered by all your apps</h1>
 
 <br><br><br><br><br><br><br><br><br><br>
 <br><br><br><br><br><br><br><br><br><br>
