@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://trendshift.io/repositories/12516" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/12516" alt="onyx-dot-app/onyx | Trendshift" style="width: 200px; height: 55px;" />
+    <img src="https://trendshift.io/api/badge/repositories/12516" alt="onyx-dot-app/onyx | Trendshift" style="width: 240px; height: 55px;" />
   </a>
 </p>
 
